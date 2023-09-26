@@ -4,4 +4,4 @@ In which I write down the stuff I'm learning about the Propeller 2. This is (or 
 
 * [Video](video)
 * [Smart pins](smart-pins)
-* [[Link Text|somepage]]
+* [[Link Text|Some-Page]]
